@@ -1,0 +1,51 @@
+{
+  "name": "transizione-5-0-calculator",
+  "version": "1.0.0",
+  "description": "Calcolatore open source iperammortamento Transizione 5.0 2026-2028 per investimenti AI delle PMI italiane. Aliquote 180/100/50% verificate dal decreto attuativo firmato il 4 maggio 2026.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "transizione-5-0",
+    "iperammortamento",
+    "italia",
+    "pmi",
+    "ai",
+    "intelligenza-artificiale",
+    "agevolazioni",
+    "fisco",
+    "mimit",
+    "italian"
+  ],
+  "author": "Luca Sammarco <info@lucasammarco.com> (https://lucasammarco.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samma1997/transizione-5-0-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samma1997/transizione-5-0-calculator/issues"
+  },
+  "homepage": "https://github.com/samma1997/transizione-5-0-calculator#readme",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}
